@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Art Portrait | Unique Custom Handmade String Art Gifts</title>
+    
+    <!-- SEO Master Configuration -->
+    <meta name="description" content="Buy custom string art portrait from your photo. Unique handmade gifts for couples, weddings, and special occasions. Order personalized wall art online in India.">
+    <meta name="keywords" content="String Art, Handmade Art, Premium Decor, Custom String Art, String Art Portrait India">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="https://stringartportrait.in/cdn/shop/files/Gold_Black_Jewellery_Logo_1.jpg?crop=center&height=32&v=1776151438&width=32" type="image/png" />
+
+    <!-- Premium Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS & FontAwesome Icons -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Tailwind Theme Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        luxuryBlack: '#0d0d0d',
+                        luxuryCharcoal: '#161616',
+                        luxuryGold: '#d4af37',
+                        luxuryGoldHover: '#b89428',
+                        luxuryCream: '#fbf9f5',
+                        brandTeal: '#3ad5e0',
+                        brandBlue: '#1a82e2'
+                    },
+                    fontFamily: {
+                        serif: ['Cormorant Garamond', 'serif'],
+                        sans: ['Montserrat', 'sans-serif'],
+                        cinzel: ['Cinzel', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <style>
+        html { scroll-behavior: smooth; }
+        .glass-header { background: rgba(10, 10, 10, 0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+        .glass-card { background: rgba(22, 22, 22, 0.75); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); border: 1px solid rgba(212, 175, 55, 0.12); }
+        .brand-string { background: linear-gradient(135deg, #3ad5e0 0%, #1a82e2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .brand-creations { background: linear-gradient(135deg, #1a82e2 0%, #7a1ae2 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .brand-03 { background: linear-gradient(180deg, #ffffff 0%, #a1a1aa 50%, #71717a 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .logo-glowing-effect { filter: drop-shadow(0px 2px 10px rgba(26, 130, 226, 0.3)); }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 5px; }
+        ::-webkit-scrollbar-track { background: #0d0d0d; }
+        ::-webkit-scrollbar-thumb { background: #d4af37; }
+
+        /* Infinite marquee scroll */
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-container { overflow: hidden; white-space: nowrap; position: relative; width: 100%; }
+        .marquee-content { display: inline-flex; animation: marquee 35s linear infinite; }
+        .marquee-content:hover, .marquee-content:active { animation-play-state: paused; }
+
+        @keyframes marquee-reverse {
+            0% { transform: translateX(-50%); }
+            100% { transform: translateX(0); }
+        }
+        .gallery-marquee-container { overflow: hidden; white-space: nowrap; position: relative; width: 100%; }
+        .gallery-marquee-content { display: inline-flex; animation: marquee-reverse 35s linear infinite; }
+        .gallery-marquee-content:hover, .gallery-marquee-content:active { animation-play-state: paused; }
+    </style>
+</head>
+<body class="bg-luxuryBlack text-luxuryCream font-sans leading-relaxed selection:bg-luxuryGold selection:text-luxuryBlack">
+
+    <!-- Toast Notification System -->
+    <div id="toast-container" class="fixed top-24 right-6 z-50 space-y-3 pointer-events-none"></div>
+
+    <!-- Header -->
+    <header class="fixed top-0 inset-x-0 z-50 glass-header border-b border-luxuryGold/10 h-20">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 h-full flex items-center justify-between">
+            <a href="#" onclick="showSection('home-view')" class="flex items-center space-x-3 group shrink-0">
+                <div class="h-11 w-11 rounded-full overflow-hidden border border-luxuryGold/40 bg-luxuryCharcoal flex items-center justify-center transition-transform duration-300 group-hover:scale-105 cursor-zoom-in" onclick="openLightbox('https://stringartportrait.in/cdn/shop/files/Gold_Black_Jewellery_Logo_2.png?v=1776151286&width=500')">
+                    <img src="https://stringartportrait.in/cdn/shop/files/Gold_Black_Jewellery_Logo_2.png?v=1776151286&width=500" alt="Logo" class="h-full w-full object-cover">
+                </div>
+                <div class="flex flex-col logo-glowing-effect notranslate">
+                    <div class="font-serif text-lg lg:text-xl font-bold tracking-[0.08em] flex items-center space-x-1">
+                        <span class="brand-string">STRING ART</span>
+                        <span class="brand-creations italic font-normal text-luxuryCream">Portrait</span>
+                    </div>
+                </div>
+            </a>
+            
+            <nav class="hidden lg:flex items-center xl:gap-8 lg:gap-4 text-xs uppercase tracking-[0.2em] font-semibold text-center">
+                <a href="#" onclick="showSection('home-view')" class="hover:text-luxuryGold transition">Home</a>
+                <a href="#gallery-section" onclick="showSection('home-view')" class="hover:text-luxuryGold transition">Gallery</a>
+                <a href="#" onclick="showSection('custom-view')" class="hover:text-luxuryGold transition text-brandTeal font-bold">Custom Studio</a>
+                <a href="#process-section" onclick="showSection('home-view')" class="hover:text-luxuryGold transition">Our Process</a>
+                <a href="#reviews-section" onclick="showSection('home-view')" class="hover:text-luxuryGold transition">Reviews</a>
+            </nav>
+
+            <div class="flex items-center gap-4">
+                <!-- Language and Currency Selection -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <div class="flex items-center space-x-1 text-[10px] uppercase text-gray-400 border-r border-luxuryGold/20 pr-4">
+                        <span class="text-luxuryGold"><i class="fa-solid fa-globe mr-1"></i></span>
+                        <select id="lang-selector" onchange="changeLanguage(this.value)" class="bg-transparent text-luxuryCream focus:outline-none cursor-pointer text-[10px] font-bold">
+                            <option value="en" class="bg-luxuryBlack">English</option>
+                            <option value="hi" class="bg-luxuryBlack">Hindi</option>
+                            <option value="zh-CN" class="bg-luxuryBlack">Chinese</option>
+                            <option value="ja" class="bg-luxuryBlack">Japanese</option>
+                        </select>
+                    </div>
+                    <div class="flex items-center space-x-2 text-[10px] uppercase text-gray-400 border-r border-luxuryGold/20 pr-4">
+                        <select id="currency-switcher" onchange="switchCurrency()" class="bg-transparent text-luxuryCream focus:outline-none cursor-pointer font-bold text-[10px]">
+                            <option value="INR" class="bg-luxuryBlack">₹ INR</option>
+                            <option value="USD" class="bg-luxuryBlack">$ USD</option>
+                        </select>
+                    </div>
+                    <button onclick="toggleTrackModal()" class="text-[10px] uppercase tracking-wider text-luxuryGold font-bold hover:text-luxuryCream transition"><i class="fa-solid fa-truck-fast mr-1"></i> Track</button>
+                </div>
+
+                <!-- Global Actions -->
+                <div class="flex items-center space-x-4">
+                    <button onclick="toggleSearch()" class="hover:text-luxuryGold transition text-lg"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <button onclick="toggleCart()" class="relative hover:text-luxuryGold transition text-lg">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span id="cart-count" class="absolute -top-2 -right-2 bg-luxuryGold text-luxuryBlack text-[10px] font-bold rounded-full h-4 w-4 flex items-center justify-center">0</span>
+                    </button>
+                    <button onclick="toggleMobileMenu()" class="lg:hidden text-luxuryGold text-xl"><i class="fa-solid fa-bars"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Slide-over Premium Mobile Menu Drawer -->
+    <div id="mobile-menu-drawer" class="fixed inset-y-0 right-0 w-full max-w-xs bg-luxuryBlack border-l border-luxuryGold/20 z-55 transform translate-x-full transition-transform duration-300 shadow-2xl flex flex-col justify-between">
+        <div class="p-6 space-y-8 flex-1 overflow-y-auto">
+            <div class="flex justify-between items-center pb-4 border-b border-luxuryGold/10">
+                <span class="font-serif text-lg tracking-widest text-luxuryGold uppercase">Aesthetics Index</span>
+                <button onclick="toggleMobileMenu()" class="text-xl text-gray-400 hover:text-luxuryGold transition"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <nav class="flex flex-col gap-6 text-xs uppercase tracking-[0.2em] font-semibold">
+                <a href="#" onclick="showSection('home-view'); toggleMobileMenu();" class="hover:text-luxuryGold transition">Home</a>
+                <a href="#gallery-section" onclick="showSection('home-view'); toggleMobileMenu();" class="hover:text-luxuryGold transition">Gallery</a>
+                <a href="#" onclick="showSection('custom-view'); toggleMobileMenu();" class="hover:text-luxuryGold transition text-brandTeal font-bold">Custom Studio</a>
+                <a href="#process-section" onclick="showSection('home-view'); toggleMobileMenu();" class="hover:text-luxuryGold transition">Our Process</a>
+                <a href="#reviews-section" onclick="showSection('home-view'); toggleMobileMenu();" class="hover:text-luxuryGold transition">Reviews</a>
+            </nav>
+            <div class="space-y-6 pt-6 border-t border-luxuryGold/10">
+                <div class="flex flex-col gap-2">
+                    <span class="text-[9px] uppercase text-gray-500 tracking-wider font-semibold">Translation</span>
+                    <select id="lang-selector-mobile" onchange="changeLanguage(this.value)" class="bg-luxuryCharcoal border border-luxuryGold/20 px-3 py-2 rounded text-[11px] font-bold text-luxuryCream">
+                        <option value="en" class="bg-luxuryBlack">English</option>
+                        <option value="hi" class="bg-luxuryBlack">Hindi</option>
+                    </select>
+                </div>
+                <div class="flex flex-col gap-2">
+                    <span class="text-[9px] uppercase text-gray-500 tracking-wider font-semibold">Valuation Currency</span>
+                    <select id="currency-switcher-mobile" onchange="switchCurrencyMobile(this.value)" class="bg-luxuryCharcoal border border-luxuryGold/20 px-3 py-2 rounded text-[11px] font-bold text-luxuryCream">
+                        <option value="INR" class="bg-luxuryBlack">₹ INR</option>
+                        <option value="USD" class="bg-luxuryBlack">$ USD</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="mobile-menu-backdrop" onclick="toggleMobileMenu()" class="fixed inset-0 bg-black/60 z-50 hidden transition-opacity duration-300"></div>
+
+    <!-- MAIN APP ROUTING VIEWS -->
+    
+    <!-- VIEW A: HOME & MAIN LANDING -->
+    <div id="home-view" class="app-route-view pt-20">
+        <!-- Hero Section -->
+        <section class="relative min-h-screen flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0" id="hero-bg-container">
+                <img id="hero-bg-img" src="https://stringartportrait.in/cdn/shop/files/ChatGPT_Image_Apr_13_2026_02_24_46_PM.png?v=1776070518&width=1536" class="w-full h-full object-cover filter brightness-[0.22] blur-[1px]" alt="Background Art">
+                <div class="absolute inset-0 bg-gradient-to-t from-luxuryBlack via-transparent to-luxuryBlack/55"></div>
+            </div>
+
+            <div class="relative z-10 max-w-5xl mx-auto px-6 text-center space-y-8">
+                <div class="flex justify-center mb-2">
+                    <div class="h-24 w-24 rounded-full overflow-hidden border-2 border-luxuryGold/40 bg-luxuryCharcoal/55 p-1 shadow-2xl cursor-zoom-in" onclick="openLightbox('https://stringartportrait.in/cdn/shop/files/Gold_Black_Jewellery_Logo_2.png?v=1776151286&width=500')">
+                        <img src="https://stringartportrait.in/cdn/shop/files/Gold_Black_Jewellery_Logo_2.png?v=1776151286&width=500" alt="Logo" class="h-full w-full rounded-full object-cover">
+                    </div>
+                </div>
+                <span class="text-luxuryGold font-serif tracking-[0.4em] text-xs uppercase block">MASTERPIECE IN EVERY THREAD</span>
+                <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl text-luxuryCream leading-none font-medium">
+                    Luxury Handmade <br><span class="italic font-light">String Art</span>
+                </h1>
+                <p class="text-gray-300 max-w-3xl mx-auto text-sm md:text-base tracking-wide font-light leading-relaxed">
+                    Crafting timeless portraits and abstract designs with thousands of threads and unwavering passion.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-6 pt-4">
+                    <a href="#gallery-section" class="w-full sm:w-auto bg-[#d4af37] hover:bg-[#b89428] text-luxuryBlack px-8 py-4 uppercase tracking-[0.2em] text-xs font-bold transition duration-300 text-center">
+                        Explore Collection
+                    </a>
+                    <button onclick="showSection('custom-view')" class="w-full sm:w-auto border border-luxuryGold/50 hover:border-luxuryGold text-luxuryGold hover:text-luxuryCream px-8 py-4 uppercase tracking-[0.2em] text-xs font-bold transition duration-300">
+                        Commission Artwork
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Curated Gallery & Portfolio -->
+        <section id="gallery-section" class="py-24 bg-luxuryCharcoal/30 border-t border-luxuryGold/10">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 space-y-2">
+                    <span class="text-luxuryGold font-serif tracking-[0.3em] text-xs uppercase">Curated Catalog</span>
+                    <h2 class="font-serif text-3xl md:text-5xl text-luxuryCream">The Masterpiece Gallery</h2>
+                    <div class="w-16 h-[1px] bg-luxuryGold mx-auto mt-4"></div>
+                </div>
+
+                <!-- Filter Controls with Category Dropdown -->
+                <div class="flex flex-wrap justify-center items-center gap-4 mb-12 bg-luxuryCharcoal/40 p-4 rounded-lg border border-luxuryGold/10">
+                    <button onclick="filterGallery('all')" id="filter-all" class="gallery-filter-btn px-6 py-2 border border-luxuryGold text-[11px] uppercase tracking-widest text-luxuryGold bg-luxuryGold/10 transition">All Masterpieces</button>
+                    <button onclick="filterGallery('portrait')" id="filter-portrait" class="gallery-filter-btn px-6 py-2 border border-transparent text-[11px] uppercase tracking-widest text-gray-400 hover:text-luxuryCream hover:border-luxuryGold/30 transition">Portraits</button>
+                    <button onclick="filterGallery('mandala')" id="filter-mandala" class="gallery-filter-btn px-6 py-2 border border-transparent text-[11px] uppercase tracking-widest text-gray-400 hover:text-luxuryCream hover:border-luxuryGold/30 transition">Mandalas</button>
+                    
+                    <div class="relative">
+                        <select id="gallery-category-dropdown" onchange="handleDropdownFilter(this.value)" class="bg-luxuryBlack border border-luxuryGold/30 text-luxuryGold px-4 py-2 text-[11px] uppercase tracking-widest focus:outline-none focus:border-luxuryGold cursor-pointer rounded">
+                            <option value="" disabled selected>⚜ More Categories</option>
+                            <option value="corporate-logos">Corporate Logos</option>
+                            <option value="family-portrait">Family Portrait</option>
+                            <option value="wedding">Wedding Portrait</option>
+                            <option value="baby">Baby Portraits</option>
+                            <option value="pet">Pet String Art</option>
+                            <option value="couple">Couple Portraits</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Curated Marquee Loop Gallery Rows -->
+                <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                     <!-- Dynamic Rows Loaded Here Via JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Handcrafting Process Section -->
+        <section id="process-section" class="py-24 bg-luxuryCharcoal/30 border-t border-luxuryGold/10">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 space-y-2">
+                    <span class="text-luxuryGold font-serif tracking-[0.3em] text-xs uppercase block">THE ART OF PRECISION</span>
+                    <h2 class="font-serif text-3xl md:text-5xl text-luxuryCream">Our Creation Process</h2>
+                    <div class="w-16 h-[1px] bg-luxuryGold mx-auto mt-4"></div>
+                </div>
+
+                <!-- Luxury Sub-Tabs for Process Navigation -->
+                <div class="flex justify-center gap-4 mb-12">
+                    <button onclick="switchProcessTab('step-by-step')" id="btn-proc-1" class="process-tab-btn active px-5 py-2 border border-brandTeal text-xs uppercase tracking-widest text-brandTeal bg-brandBlue/10 transition">Creation Philosophy</button>
+                    <button onclick="switchProcessTab('checklist')" id="btn-proc-2" class="process-tab-btn px-5 py-2 border border-transparent text-xs uppercase tracking-widest text-gray-400 hover:text-luxuryCream hover:border-luxuryGold/30 transition">15-Step Master Craftsmanship</button>
+                </div>
+
+                <!-- 7-Step Philosophy -->
+                <div id="process-tab-content-1" class="animate-fadeIn">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="process-step-card glass-card p-6 space-y-4 text-center rounded-lg border border-luxuryGold/20">
+                            <span class="font-serif text-5xl text-brandTeal font-light">01</span>
+                            <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-camera-retro"></i></div>
+                            <h4 class="font-serif text-lg text-luxuryCream uppercase tracking-wider">1. Upload Photo</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">Provide your favorite high-resolution photo or corporate logo vector file.</p>
+                        </div>
+                        <div class="process-step-card glass-card p-6 space-y-4 text-center rounded-lg border border-luxuryGold/20">
+                            <span class="font-serif text-5xl text-brandBlue font-light">02</span>
+                            <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                            <h4 class="font-serif text-lg text-luxuryCream uppercase tracking-wider">2. Design Verification</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">Our design team mathematically constructs and refines your custom string art preview grid.</p>
+                        </div>
+                        <div class="process-step-card glass-card p-6 space-y-4 text-center rounded-lg border border-luxuryGold/20">
+                            <span class="font-serif text-5xl text-luxuryGold font-light">03</span>
+                            <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-hammer"></i></div>
+                            <h4 class="font-serif text-lg text-luxuryCream uppercase tracking-wider">3. Precision Hammering</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">Nails are placed and manually aligned on premium hardwood bases with absolute spatial accuracy.</p>
+                        </div>
+                        <div class="process-step-card glass-card p-6 space-y-4 text-center rounded-lg border border-luxuryGold/20">
+                            <span class="font-serif text-5xl text-brandTeal font-light">04</span>
+                            <div class="text-luxuryGold text-2xl"><i class="fa-solid fa-ring"></i></div>
+                            <h4 class="font-serif text-lg text-luxuryCream uppercase tracking-wider">4. Hand Weaving</h4>
+                            <p class="text-xs text-gray-400 leading-relaxed">Thousands of structural thread loops are hand-woven to build photorealistic gradients.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab Content 2: 15-Step Professional Heritage Checklist -->
+                <div id="process-tab-content-2" class="hidden animate-fadeIn">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                        <div class="heritage-step-card glass-card p-6 rounded-lg border-l-4 border-brandTeal">
+                            <h4 class="font-serif text-base text-luxuryGold font-semibold">Step 1: Design Mapping</h4>
+                            <p class="text-xs text-gray-300 mt-2">Converting design structures mathematically into high-density coordinates.</p>
+                        </div>
+                        <div class="heritage-step-card glass-card p-6 rounded-lg border-l-4 border-brandBlue">
+                            <h4 class="font-serif text-base text-luxuryGold font-semibold">Step 2: Base Selection</h4>
+                            <p class="text-xs text-gray-300 mt-2">Selecting premium warp-resistant MDF or sustainable natural pine wood sheets.</p>
+                        </div>
+                        <div class="heritage-step-card glass-card p-6 rounded-lg border-l-4 border-[#d4af37]">
+                            <h4 class="font-serif text-base text-luxuryGold font-semibold">Step 3: Surface Treatment</h4>
+                            <p class="text-xs text-gray-300 mt-2">Executing precision sanding followed by matte obsidian prime coat applications.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Collector Testimonials -->
+        <section id="reviews-section" class="py-24 bg-luxuryCharcoal/30 border-t border-luxuryGold/10 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 lg:px-8">
+                <div class="text-center mb-16 space-y-2">
+                    <span class="text-luxuryGold font-serif tracking-[0.3em] text-xs uppercase">Collector Testimonials</span>
+                    <h2 class="font-serif text-3xl md:text-5xl text-luxuryCream">Collector Stories</h2>
+                    <div class="w-16 h-[1px] bg-luxuryGold mx-auto mt-4"></div>
+                </div>
+            </div>
+
+            <!-- Horizontal Infinite Marquee -->
+            <div class="marquee-container w-full py-4">
+                <div class="marquee-content space-x-8" id="reviews-container"></div>
+            </div>
+
+            <!-- Submit Review Action Button -->
+            <div class="text-center mt-12">
+                <button onclick="toggleReviewModal()" class="bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack px-8 py-3 text-xs uppercase tracking-widest font-bold transition">
+                    <i class="fa-solid fa-pen-nib mr-2"></i> Submit Your Experience
+                </button>
+            </div>
+        </section>
+    </div>
+
+    <!-- VIEW B: INTERACTIVE CUSTOM PORTRAIT STUDIO -->
+    <div id="custom-view" class="app-route-view hidden min-h-screen pt-28 pb-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16 space-y-2">
+            <span class="text-luxuryGold font-serif tracking-[0.3em] text-xs uppercase">THREAD VISUALIZATION STUDIO</span>
+            <h2 class="font-serif text-3xl md:text-5xl text-luxuryCream">Interactive Creation Studio</h2>
+            <div class="w-16 h-[1px] bg-luxuryGold mx-auto mt-4"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+            <!-- Form Specs Panel -->
+            <div class="lg:col-span-5 glass-card p-8 space-y-6">
+                <h3 class="font-serif text-xl text-luxuryGold tracking-wide">Configure Specifications</h3>
+                
+                <div>
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-2">Canvas Archetype & Size</label>
+                    <select id="custom-size" class="w-full bg-luxuryBlack border border-luxuryGold/20 text-luxuryCream px-4 py-3 text-xs focus:outline-none focus:border-luxuryGold">
+                        <option value="42cm">42cm - Mini Profile</option>
+                        <option value="60cm" selected>60cm - Standard Premium (Bestseller)</option>
+                        <option value="95cm">95cm - Royal Grand</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-2">Frame Aesthetics</label>
+                    <select id="custom-frame" class="w-full bg-luxuryBlack border border-luxuryGold/20 text-luxuryCream px-4 py-3 text-xs focus:outline-none focus:border-luxuryGold">
+                        <option value="wood-black" selected>Wood - Black</option>
+                        <option value="wood-white">Wood - White</option>
+                        <option value="pvc-brown">PVC - Brown</option>
+                        <option value="without-frame">No Frame</option>
+                    </select>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400">Select Thread Materials</label>
+                    <div class="grid grid-cols-2 gap-2 bg-luxuryBlack/50 p-3 border border-luxuryGold/10 text-xs rounded">
+                        <label class="flex items-center space-x-2"><input type="checkbox" name="threads" value="Silk" checked class="accent-luxuryGold"> <span>Silk Filaments</span></label>
+                        <label class="flex items-center space-x-2"><input type="checkbox" name="threads" value="Cotton" class="accent-luxuryGold"> <span>Egyptian Cotton</span></label>
+                        <label class="flex items-center space-x-2"><input type="checkbox" name="threads" value="Metallic" class="accent-luxuryGold"> <span>Metallic Wires</span></label>
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-2">Additional Custom Details & Instructions</label>
+                    <textarea id="custom-details-msg" rows="3" placeholder="Enter custom names, dates, references or specific color requirements here..." class="w-full bg-luxuryBlack border border-luxuryGold/20 p-3 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold placeholder-gray-600 rounded"></textarea>
+                </div>
+
+                <div class="border-t border-luxuryGold/10 pt-4">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-xs uppercase tracking-wider text-gray-400">Pricing Formulation:</span>
+                        <span class="font-serif text-sm text-luxuryGold font-bold uppercase tracking-widest">Custom Quote on WhatsApp</span>
+                    </div>
+                    <button onclick="dispatchCustomOrder()" class="w-full bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack text-center py-4 font-bold text-xs uppercase tracking-widest transition rounded shadow">
+                        Submit Design to Artist
+                    </button>
+                </div>
+            </div>
+
+            <!-- Detailed Main Types of String Art Directory Section -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="border-b border-luxuryGold/10 pb-4 flex justify-between items-center">
+                    <h3 class="font-serif text-xl text-luxuryGold uppercase tracking-wide">Main Types of String Art</h3>
+                    <span class="text-[10px] uppercase text-gray-500 tracking-widest">Interactive Index</span>
+                </div>
+                <div id="string-art-index-accordion" class="space-y-3">
+                    <!-- Populated dynamically via JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- VIEW C: SECURED ADMINISTRATIVE CONTROL CENTRE -->
+    <div id="admin-view" class="app-route-view hidden min-h-screen pt-28 pb-20 px-6 max-w-7xl mx-auto">
+        
+        <!-- Admin Verification Shield -->
+        <div id="admin-login-shield" class="max-w-md mx-auto glass-card p-8 space-y-6 animate-fadeIn">
+            <div class="text-center space-y-2">
+                <div class="text-4xl text-luxuryGold"><i class="fa-solid fa-lock"></i></div>
+                <h3 class="font-serif text-2xl text-luxuryGold uppercase tracking-wider notranslate">Access Restrict System</h3>
+                <p class="text-[10px] text-gray-400 uppercase tracking-widest notranslate">Operator session token required</p>
+            </div>
+            <div class="space-y-4">
+                <input type="password" id="admin-pass" placeholder="••••••••" class="w-full bg-luxuryBlack border border-luxuryGold/25 px-4 py-3 text-sm focus:outline-none focus:border-luxuryGold text-center tracking-widest text-luxuryCream notranslate">
+                <p id="admin-err" class="text-xs text-red-500 hidden text-center notranslate">Security credentials incorrect. Access denied.</p>
+                <button onclick="handleAdminAuth()" class="w-full bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack py-3 text-xs uppercase tracking-widest font-bold transition notranslate">Unlock Dashboard</button>
+            </div>
+        </div>
+
+        <!-- Authorized Admin Panel Structure -->
+        <div id="admin-dashboard-panel" class="hidden space-y-8 animate-fadeIn">
+            <div class="flex justify-between items-center border-b border-luxuryGold/20 pb-4">
+                <h2 class="font-serif text-2xl text-luxuryGold tracking-wider uppercase notranslate">Secured Executive Admin Suite</h2>
+                <div class="flex space-x-4">
+                    <button onclick="handleAdminLogOut()" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 text-xs uppercase tracking-widest font-bold transition rounded notranslate">Logout Session</button>
+                    <button onclick="showSection('home-view')" class="text-xs border border-luxuryGold/30 hover:border-luxuryGold px-4 py-2 text-luxuryGold transition rounded notranslate">Back to Site</button>
+                </div>
+            </div>
+
+            <!-- Dashboard Stats Row (Simulated Stats) -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-4">
+                <div class="glass-card p-6">
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest">Simulated Revenue</p>
+                    <p class="text-2xl text-luxuryGold font-bold font-serif mt-1">₹4,25,800</p>
+                </div>
+                <div class="glass-card p-6">
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest">Active Commissions</p>
+                    <p class="text-2xl text-luxuryCream font-bold mt-1">12 Pending</p>
+                </div>
+                <div class="glass-card p-6">
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest">Unique Site Views</p>
+                    <p class="text-2xl text-luxuryCream font-bold mt-1">1,480 Sessions</p>
+                </div>
+                <div class="glass-card p-6">
+                    <p class="text-[10px] text-gray-500 uppercase tracking-widest">Direct Conversion</p>
+                    <p class="text-2xl text-emerald-500 font-bold mt-1">4.8% Rate</p>
+                </div>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="flex gap-4 border-b border-luxuryGold/20 pb-2 mb-6">
+                <button onclick="switchAdminTab('portfolio')" id="admin-tab-portfolio" class="px-4 py-2 border-b-2 border-luxuryGold text-luxuryGold text-xs uppercase tracking-widest font-bold transition">Portfolio Masterpieces</button>
+                <button onclick="switchAdminTab('hero-banner')" id="admin-tab-hero" class="px-4 py-2 border-b-2 border-transparent text-gray-400 hover:text-luxuryCream text-xs uppercase tracking-widest font-bold transition">Change Hero Background</button>
+                <button onclick="switchAdminTab('data-backup')" id="admin-tab-backup" class="px-4 py-2 border-b-2 border-transparent text-gray-400 hover:text-luxuryCream text-xs uppercase tracking-widest font-bold transition">Backup & Restore</button>
+            </div>
+
+            <!-- Tab 1: Portfolio Masterpieces Panel -->
+            <div id="admin-portfolio-section" class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-6 glass-card p-8 space-y-6">
+                    <h3 class="font-serif text-lg text-luxuryGold" id="admin-p-form-title">Add Portfolio Artwork</h3>
+                    <form onsubmit="handleAdminAddProduct(event)" class="space-y-3">
+                        <div>
+                            <label class="block text-[10px] uppercase text-gray-400">Artwork Name</label>
+                            <input type="text" id="admin-p-name" required class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-2 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold">
+                        </div>
+                        <div>
+                            <label class="block text-[10px] uppercase text-gray-400">Category Selection</label>
+                            <select id="admin-p-cat" class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-2 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold">
+                                <option value="portrait">Portrait</option>
+                                <option value="mandala">Mandala</option>
+                                <option value="corporate-logos">Corporate Logos</option>
+                                <option value="luxury-collection">Luxury Collection</option>
+                            </select>
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block text-[10px] uppercase text-gray-400">Price (₹)</label>
+                                <input type="number" id="admin-p-price" required class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-2 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold">
+                            </div>
+                            <div>
+                                <label class="block text-[10px] uppercase text-gray-400">Compare Price (₹)</label>
+                                <input type="number" id="admin-p-compare-price" placeholder="Optional" class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-2 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold">
+                            </div>
+                        </div>
+                        
+                        <!-- Client-Side Compressed File Upload Frame (Wipes localstorage bugs) -->
+                        <div class="p-4 bg-luxuryBlack/40 border border-luxuryGold/15 rounded">
+                            <p class="text-[10px] text-luxuryGold uppercase tracking-widest font-bold mb-2">Upload Display Photo (Auto Compressed)</p>
+                            <input type="file" id="admin-p-img-file" accept="image/*" required class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-1.5 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold rounded">
+                        </div>
+
+                        <div>
+                            <label class="block text-[10px] uppercase text-gray-400">Description</label>
+                            <textarea id="admin-p-desc" required rows="2" class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-2 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack py-2.5 text-xs uppercase tracking-widest font-bold transition rounded">Publish to Catalog</button>
+                    </form>
+                </div>
+
+                <div class="lg:col-span-6 glass-card p-8 space-y-4">
+                    <h3 class="font-serif text-lg text-luxuryGold border-b border-luxuryGold/10 pb-4">Manage Catalog (Click trash to delete)</h3>
+                    <div id="admin-products-list" class="space-y-2 max-h-[500px] overflow-y-auto pr-2"></div>
+                </div>
+            </div>
+
+            <!-- Tab 2: Change Hero Background Banner -->
+            <div id="admin-hero-banner-section" class="hidden glass-card p-8 space-y-6">
+                <h3 class="font-serif text-lg text-luxuryGold border-b border-luxuryGold/10 pb-4">Change Hero Background Image</h3>
+                <div class="p-4 bg-luxuryBlack/40 border border-luxuryGold/15 rounded space-y-4">
+                    <p class="text-xs text-gray-300">Upload any landscape image to replace the current background on the home page (Auto Compressed):</p>
+                    <input type="file" id="admin-hero-file" accept="image/*" onchange="uploadHeroBackground(event)" class="w-full bg-luxuryBlack border border-luxuryGold/20 px-3 py-1.5 text-xs text-luxuryCream focus:outline-none focus:border-luxuryGold rounded">
+                    <button onclick="resetHeroBackground()" class="bg-red-600 hover:bg-red-700 text-white px-4 py-2 text-xs uppercase tracking-widest font-bold transition rounded">Reset to Default Background</button>
+                </div>
+            </div>
+
+            <!-- Tab 3: Data Backup & Portability Section -->
+            <div id="admin-data-backup-section" class="hidden glass-card p-8 space-y-6">
+                <h3 class="font-serif text-lg text-luxuryGold border-b border-luxuryGold/10 pb-4">Portfolio Backup & JSON Sync</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="p-4 bg-luxuryBlack/40 border border-luxuryGold/15 rounded space-y-3">
+                        <h4 class="text-xs uppercase text-luxuryGold font-bold">1. Download System Backup</h4>
+                        <p class="text-xs text-gray-400">Save all product items, customized spec lists, and simulated order records as a single downloadable JSON backup file.</p>
+                        <button onclick="exportJSONBackup()" class="bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack px-4 py-2.5 text-xs uppercase tracking-widest font-bold transition rounded shadow">Download Backup (.JSON)</button>
+                    </div>
+                    <div class="p-4 bg-luxuryBlack/40 border border-luxuryGold/15 rounded space-y-3">
+                        <h4 class="text-xs uppercase text-luxuryGold font-bold">2. Restore System Backup</h4>
+                        <p class="text-xs text-gray-400">Restore all of your listings and site catalog from a previously saved JSON configuration file.</p>
+                        <input type="file" id="json-import-file" accept=".json" onchange="importJSONBackup(event)" class="hidden">
+                        <button onclick="triggerJSONImport()" class="bg-neutral-800 hover:bg-neutral-700 text-luxuryCream border border-luxuryGold/30 px-4 py-2.5 text-xs uppercase tracking-widest font-bold transition rounded shadow">Restore Backup (.JSON)</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Interactive Track Order Popup Modal -->
+    <div id="track-modal" class="fixed inset-0 bg-luxuryBlack/90 z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-card max-w-lg w-full p-8 relative space-y-6 rounded-lg border border-luxuryGold/20">
+            <button onclick="toggleTrackModal()" class="absolute top-4 right-4 text-2xl text-gray-400 hover:text-luxuryGold"><i class="fa-solid fa-xmark"></i></button>
+            <div class="text-center space-y-2">
+                <h3 class="font-serif text-2xl text-luxuryGold uppercase tracking-widest">Track Order Status</h3>
+                <p class="text-[10px] text-gray-400 uppercase tracking-widest">Enter reference code to view production state</p>
+            </div>
+            
+            <div class="space-y-4">
+                <input type="text" id="order-track-id" placeholder="e.g. SC03-2415" class="w-full bg-luxuryBlack border border-luxuryGold/25 px-4 py-3 text-sm focus:outline-none focus:border-luxuryGold text-center uppercase tracking-widest text-luxuryCream">
+                <button onclick="trackArtwork()" class="w-full bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack py-3 text-xs uppercase tracking-widest font-bold transition">Verify Status</button>
+            </div>
+
+            <!-- Dynamic Track Results -->
+            <div id="track-result" class="hidden glass-card p-4 space-y-4 border border-luxuryGold/20 rounded">
+                <div class="flex justify-between text-xs pb-2 border-b border-luxuryGold/10">
+                    <span class="text-gray-400">Order Ref: <b id="track-display-id" class="text-luxuryGold"></b></span>
+                    <span class="text-luxuryGold font-bold">Phase: <span id="track-display-phase" class="text-luxuryCream">Threading</span></span>
+                </div>
+                <div class="grid grid-cols-3 gap-2 text-center text-[9px] uppercase tracking-wider">
+                    <div id="track-step-1" class="p-2 bg-luxuryGold/10 border border-luxuryGold/30 text-luxuryGold rounded">1. Mapping</div>
+                    <div id="track-step-2" class="p-2 bg-neutral-900 text-gray-600 rounded">2. Weaving</div>
+                    <div id="track-step-3" class="p-2 bg-neutral-900 text-gray-600 rounded">3. Dispatch</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Review Submission Form Modal -->
+    <div id="review-modal" class="fixed inset-0 bg-luxuryBlack/90 z-50 hidden flex items-center justify-center p-4">
+        <div class="glass-card max-w-lg w-full p-8 relative rounded-lg border border-luxuryGold/20 shadow-2xl">
+            <button onclick="toggleReviewModal()" class="absolute top-4 right-4 text-2xl text-gray-400 hover:text-luxuryGold"><i class="fa-solid fa-xmark"></i></button>
+            <h3 class="font-serif text-2xl text-luxuryGold text-center mb-6">Submit Your Experience</h3>
+            <form onsubmit="handleReviewSubmit(event)" class="space-y-4">
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-1">Your Name</label>
+                        <input type="text" id="review-form-name" required class="w-full bg-luxuryBlack border border-luxuryGold/20 px-4 py-2 text-xs focus:outline-none focus:border-luxuryGold text-luxuryCream rounded">
+                    </div>
+                    <div>
+                        <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-1">Stars Selection</label>
+                        <select id="review-form-rating" class="w-full bg-luxuryBlack border border-luxuryGold/20 px-4 py-2 text-xs focus:outline-none focus:border-luxuryGold text-luxuryCream rounded">
+                            <option value="5">⭐⭐⭐⭐⭐ 5 Stars</option>
+                            <option value="4">⭐⭐⭐⭐ 4 Stars</option>
+                            <option value="3">⭐⭐⭐ 3 Stars</option>
+                            <option value="2">⭐⭐ 2 Stars</option>
+                            <option value="1">⭐ 1 Star</option>
+                        </select>
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-[10px] uppercase tracking-wider text-gray-400 mb-1">Your Review</label>
+                    <textarea id="review-form-text" required rows="4" class="w-full bg-luxuryBlack border border-luxuryGold/20 px-4 py-2 text-xs focus:outline-none focus:border-luxuryGold text-luxuryCream rounded"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack py-3 text-xs uppercase tracking-widest font-bold transition rounded shadow">Publish Experience</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div id="product-modal" class="fixed inset-0 bg-luxuryBlack/95 z-55 hidden flex items-center justify-center p-4 overflow-y-auto animate-fadeIn">
+        <div class="glass-card max-w-5xl w-full p-6 md:p-10 relative rounded-xl border border-luxuryGold/20 max-h-[95vh] overflow-y-auto space-y-6">
+            <button onclick="closeProductModal()" class="absolute top-4 right-4 text-3xl text-gray-400 hover:text-luxuryGold transition z-10"><i class="fa-solid fa-xmark"></i></button>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="relative bg-neutral-900/60 rounded-lg border border-luxuryGold/15 overflow-hidden aspect-square flex items-center justify-center p-2 group shadow-2xl">
+                        <img id="modal-img" src="" class="w-full h-full object-cover rounded cursor-zoom-in transition duration-500 hover:scale-105" alt="Active Art Image" onclick="openLightbox(this.src)">
+                    </div>
+                    <div id="modal-media-previews" class="flex space-x-2 overflow-x-auto py-2 scrollbar-none"></div>
+                </div>
+
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <div class="flex justify-between items-start gap-4">
+                            <span class="text-luxuryGold font-serif tracking-[0.2em] text-[10px] uppercase">Unique Artisan Commission</span>
+                            <div class="flex items-center text-luxuryGold text-xs gap-1" id="modal-stars-container"></div>
+                        </div>
+                        <h3 id="modal-title" class="font-serif text-3xl md:text-4xl text-luxuryCream mt-2 leading-tight font-bold">Masterpiece</h3>
+                        <div class="flex items-baseline space-x-4 mt-3">
+                            <span id="modal-price" class="text-3xl text-luxuryGold font-bold font-serif">₹0</span>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3">
+                        <p id="modal-desc" class="text-xs text-gray-300 leading-relaxed font-light"></p>
+                    </div>
+
+                    <!-- Action and Share Buttons -->
+                    <div class="space-y-4 pt-4 border-t border-luxuryGold/10">
+                        <div class="grid grid-cols-2 gap-4">
+                            <button id="modal-whatsapp-btn" class="bg-emerald-600 hover:bg-emerald-700 text-white py-3 text-xs uppercase tracking-widest font-bold transition rounded shadow flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp Inquiry
+                            </button>
+                            <a href="https://www.instagram.com/stringartportrait1" target="_blank" class="bg-pink-600 hover:bg-pink-700 text-white py-3 text-xs uppercase tracking-widest font-bold transition rounded shadow flex items-center justify-center gap-2 text-center">
+                                <i class="fa-brands fa-instagram text-sm"></i> Instagram DM
+                            </a>
+                        </div>
+                        
+                        <div class="grid grid-cols-2 gap-2">
+                            <button id="modal-share-copy-btn" onclick="copyShareLink()" class="bg-neutral-800 hover:bg-neutral-700 text-luxuryCream py-2 text-[10px] uppercase tracking-wider font-bold transition rounded flex items-center justify-center gap-1.5 border border-luxuryGold/10">
+                                <i class="fa-regular fa-copy text-luxuryGold"></i> Copy Link
+                            </button>
+                            <button id="modal-cert-btn" onclick="generateDigitalCertificate()" class="bg-neutral-800 hover:bg-neutral-700 text-luxuryCream py-2 text-[10px] uppercase tracking-wider font-bold transition rounded flex items-center justify-center gap-1.5 border border-luxuryGold/10">
+                                <i class="fa-solid fa-certificate text-luxuryGold"></i> Certificate
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="fixed inset-0 bg-black/95 z-55 hidden flex items-center justify-center p-4 cursor-zoom-out" onclick="closeLightbox()">
+        <button onclick="closeLightbox()" class="absolute top-6 right-6 text-3xl text-gray-400 hover:text-luxuryGold"><i class="fa-solid fa-xmark"></i></button>
+        <img id="lightbox-img" class="max-h-[90vh] max-w-full object-contain rounded shadow-2xl transition-transform duration-300" src="" alt="Enlarged Masterpiece View">
+    </div>
+
+    <!-- Shopping Drawer -->
+    <div id="cart-drawer" class="fixed inset-y-0 right-0 max-w-md w-full bg-luxuryCharcoal border-l border-luxuryGold/20 z-50 transform translate-x-full transition-transform duration-300 shadow-2xl flex flex-col">
+        <div class="p-6 border-b border-luxuryGold/10 flex justify-between items-center bg-luxuryBlack">
+            <h3 class="font-serif text-xl text-luxuryGold tracking-wide">Selected Masterpieces</h3>
+            <button onclick="toggleCart()" class="text-luxuryCream hover:text-luxuryGold"><i class="fa-solid fa-xmark text-xl"></i></button>
+        </div>
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-6 space-y-4">
+            <p id="cart-empty-msg" class="text-xs text-gray-500 text-center py-8">Your collection container is empty.</p>
+        </div>
+        <div class="p-6 border-t border-luxuryGold/10 bg-luxuryBlack space-y-4">
+            <div class="flex justify-between items-center text-xs uppercase tracking-wider">
+                <span>Value:</span>
+                <span id="cart-total-price" class="font-serif text-xl text-luxuryGold font-bold">₹0</span>
+            </div>
+            <button onclick="dispatchCartCheckout()" class="w-full bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack text-center py-4 font-bold text-xs uppercase tracking-widest transition">
+                Proceed Order to WhatsApp
+            </button>
+        </div>
+    </div>
+
+    <!-- Search Overlay -->
+    <div id="search-overlay" class="fixed inset-0 bg-luxuryBlack/95 z-55 hidden flex items-center justify-center p-6">
+        <button onclick="toggleSearch()" class="absolute top-8 right-8 text-3xl text-gray-400 hover:text-luxuryGold"><i class="fa-solid fa-xmark"></i></button>
+        <div class="max-w-xl w-full space-y-4">
+            <p class="text-[10px] text-luxuryGold uppercase tracking-widest font-bold text-center">Search Our Curated Masterpieces</p>
+            <input type="text" id="search-input" onkeyup="handleSearch(event)" placeholder="Press Enter to Search..." class="w-full bg-luxuryBlack border border-luxuryGold/35 px-6 py-4 text-sm focus:outline-none focus:border-luxuryGold text-center text-luxuryCream rounded-lg tracking-wider">
+        </div>
+    </div>
+
+    <!-- Art Class Preview Modal (Simulator Backdrop) -->
+    <div id="art-class-modal" class="fixed inset-0 bg-luxuryBlack/95 z-55 hidden flex items-center justify-center p-4">
+        <div class="glass-card max-w-lg w-full p-8 relative space-y-4 rounded-lg border border-luxuryGold/20">
+            <button onclick="toggleArtClassModal()" class="absolute top-4 right-4 text-2xl text-gray-400 hover:text-luxuryGold"><i class="fa-solid fa-xmark"></i></button>
+            <h3 id="class-modal-title" class="font-serif text-xl text-luxuryGold uppercase tracking-widest">Aesthetics Pattern</h3>
+            <p id="class-modal-desc" class="text-xs text-gray-300 leading-relaxed"></p>
+            <div class="h-44 bg-neutral-950 rounded border border-luxuryGold/10 flex items-center justify-center relative overflow-hidden">
+                <!-- Decorative simulated canvas pattern background -->
+                <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle, #d4af37 1px, transparent 1px); background-size: 10px 10px;"></div>
+                <div class="absolute w-28 h-28 rounded-full border border-luxuryGold/30 animate-spin" style="border-style: dashed; animation-duration: 10s;"></div>
+                <span class="text-[10px] text-luxuryGold uppercase tracking-widest font-bold z-10"><i class="fa-solid fa-circle-notch animate-spin mr-2"></i> Mapping Math Coordinates...</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-luxuryBlack border-t border-luxuryGold/10 py-16">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-12">
+            <div class="space-y-4">
+                <div class="flex items-center space-x-3 group">
+                    <div class="h-10 w-10 rounded-full overflow-hidden border border-luxuryGold/40 bg-luxuryCharcoal flex items-center justify-center">
+                        <img src="https://stringartportrait.in/cdn/shop/files/Gold_Black_Jewellery_Logo_2.png?v=1776151286&width=500" alt="Logo" class="h-full w-full object-cover">
+                    </div>
+                    <div class="font-serif text-base lg:text-lg font-bold tracking-[0.08em] flex items-center space-x-1 logo-glowing-effect notranslate">
+                        <span class="brand-string">STRING ART</span>
+                        <span class="brand-creations italic font-normal text-luxuryCream">Portrait</span>
+                    </div>
+                </div>
+                <p class="text-[11px] text-gray-500 leading-relaxed">International-caliber handcrafted luxury string art pieces based out of India, crafted for modern interiors and elite collectors.</p>
+                <div class="text-[11px] text-gray-400 space-y-2 pt-2">
+                    <p><a href="https://wa.me/919079231779" target="_blank" class="hover:text-luxuryGold flex items-center"><i class="fa-brands fa-whatsapp text-emerald-500 w-5 text-sm"></i> <span>+91 90792 31779</span></a></p>
+                    <p><a href="mailto:stringartportrait1@gmail.com" class="hover:text-luxuryGold flex items-center"><i class="fa-solid fa-envelope text-red-400 w-5 text-sm"></i> <span>stringartportrait1@gmail.com</span></a></p>
+                </div>
+            </div>
+            
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold text-luxuryGold mb-4">Aesthetics Directory</h4>
+                <ul class="space-y-2 text-xs text-gray-400">
+                    <li><a href="#gallery-section" class="hover:text-luxuryGold">Custom Portraits</a></li>
+                    <li><a href="#gallery-section" class="hover:text-luxuryGold">Sacred Mandala Art</a></li>
+                    <li><a href="#gallery-section" class="hover:text-luxuryGold">Couple Milestones</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h4 class="text-xs uppercase tracking-widest font-bold text-luxuryGold mb-4">Collector Support</h4>
+                <ul class="space-y-2 text-xs text-gray-400">
+                    <li><a href="#" onclick="toggleTrackModal()" class="hover:text-luxuryGold">Track Order</a></li>
+                    <li><a href="https://wa.me/919079231779" target="_blank" class="hover:text-luxuryGold font-semibold text-luxuryGold"><i class="fa-brands fa-whatsapp mr-1"></i> WhatsApp Inquiry</a></li>
+                    <li><button onclick="requestAdminAccess()" class="hover:text-luxuryGold text-left focus:outline-none">🔒 Secure Executive Panel</button></li>
+                </ul>
+            </div>
+            
+            <div class="space-y-4">
+                <h4 class="text-xs uppercase tracking-widest font-bold text-luxuryGold">Follow Our Art</h4>
+                <p class="text-[10px] text-gray-400 leading-tight">Explore reels, processes, and daily designs on our social media platforms.</p>
+                <div class="flex space-x-3 pt-2">
+                    <a href="https://www.instagram.com/stringartportrait1" target="_blank" class="text-gray-400 hover:text-luxuryGold text-lg"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=61572480607991" target="_blank" class="text-gray-400 hover:text-luxuryGold text-lg"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+                <p class="text-[10px] text-gray-500 pt-2">© 2026 String Art Portrait. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Social widget -->
+    <div class="fixed bottom-6 right-6 z-50 flex flex-col items-center">
+        <div id="social-hub-menu" class="flex flex-col items-center gap-3 mb-3 scale-y-0 opacity-0 translate-y-10 transition-all duration-300 origin-bottom pointer-events-none">
+            <a href="mailto:stringartportrait1@gmail.com" class="bg-red-500 hover:bg-red-600 text-white h-11 w-11 rounded-full flex items-center justify-center text-lg shadow-xl hover:scale-110 transition duration-300 pointer-events-auto"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.instagram.com/stringartportrait1" target="_blank" class="bg-gradient-to-tr from-yellow-500 via-pink-500 to-purple-600 hover:opacity-90 text-white h-11 w-11 rounded-full flex items-center justify-center text-lg shadow-xl hover:scale-110 transition duration-300 pointer-events-auto"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+        <div class="flex items-center gap-2">
+            <button onclick="toggleSocialHub()" class="bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack h-10 w-10 rounded-full flex items-center justify-center shadow-lg hover:scale-105 transition border border-luxuryGold/40"><i id="hub-trigger-icon" class="fa-solid fa-chevron-up text-xs font-bold"></i></button>
+            <a href="https://wa.me/919079231779" target="_blank" class="bg-[#25d366] hover:bg-[#20ba5a] text-white h-14 w-14 rounded-full flex items-center justify-center text-2xl shadow-xl hover:scale-110 transition border border-white/10"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+    <!-- CORE JAVA SCRIPT SYSTEM -->
+    <script>
+        // --- 1. LOCAL STORAGE & DATA MODEL (QUOTA COMPRESSION EMBEDDED) ---
+        
+        // Smart Canvas-based client-side image compression to bypass browser 5MB storage limits [3]
+        function compressAndConvertImage(file, maxWidth = 600, maxHeight = 600, quality = 0.75) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.readAsDataURL(file);
+                reader.onload = (event) => {
+                    const img = new Image();
+                    img.src = event.target.result;
+                    img.onload = () => {
+                        const canvas = document.createElement('canvas');
+                        let width = img.width;
+                        let height = img.height;
+
+                        if (width > height) {
+                            if (width > maxWidth) {
+                                height = Math.round((height * maxWidth) / width);
+                                width = maxWidth;
+                            }
+                        } else {
+                            if (height > maxHeight) {
+                                width = Math.round((width * maxHeight) / height);
+                                height = maxHeight;
+                            }
+                        }
+
+                        canvas.width = width;
+                        canvas.height = height;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, width, height);
+                        
+                        // Convert to highly compact JPEG Base64
+                        const compressedBase64 = canvas.toDataURL('image/jpeg', quality);
+                        resolve(compressedBase64);
+                    };
+                    img.onerror = (err) => reject(err);
+                };
+                reader.onerror = (err) => reject(err);
+            });
+        }
+
+        const DEFAULT_CATALOG = [
+            {
+                id: "p1",
+                name: "Heartfelt Strings: A Masterpiece for Her",
+                category: "portrait",
+                price: 4999,
+                comparePrice: 5999,
+                img: "https://stringartportrait.in/cdn/shop/files/3468d537-2a4b-4371-9694-b8b6968b6935.webp",
+                desc: "Handcrafted monochrome string art capturing absolute emotional elegance with thousands of meticulously laid silk threads.",
+                artType: "Monochrome Portrait", boardSize: "36 x 36 Inches", boardColor: "Matte Black", frameType: "Stained Hardwood", frameColor: "Vintage Gold", threadMaterial: "Nylon Silk Filaments", threadThickness: "0.6mm", threadSize: "No. 3", threadColor: "Black and Silver", nails: 3200, hours: "18 Hours", difficulty: "Expert (4/5)", dateAdded: "2026-07-09", availability: "In Stock"
+            },
+            {
+                id: "p2",
+                name: "Custom String Art Portrait",
+                category: "portrait",
+                price: 4999,
+                comparePrice: 6999,
+                img: "https://stringartportrait.in/cdn/shop/files/imgi_47_custom-string-art-portrait-personalized-gift-handcrafted-wall-art-9559820.jpg",
+                desc: "Convert your beloved couple photo into a stunning string art installation. Premium wooden frame setup is fully included.",
+                artType: "Custom Couple Portrait", boardSize: "36 x 36 Inches", boardColor: "Matte Black", frameType: "Stained Hardwood", frameColor: "Matte Black", threadMaterial: "Premium Cotton filaments", threadThickness: "0.8mm", threadSize: "No. 5", threadColor: "Charcoal & White", nails: 3600, hours: "24 Hours", difficulty: "Expert (4/5)", dateAdded: "2026-07-10", availability: "In Stock"
+            },
+            {
+                id: "p3",
+                name: "Beauty in a Thread",
+                category: "portrait",
+                price: 4999,
+                comparePrice: 5899,
+                img: "https://stringartportrait.in/cdn/shop/files/width_309_2.jpg",
+                desc: "An elaborate, highly textured handmade portrait showcasing beautiful thread layering depths on black matte wood board.",
+                artType: "Modern Silhouette Shading", boardSize: "36 x 36 Inches", boardColor: "Matte Black", frameType: "Engineered Wood", frameColor: "Metallic Gold", threadMaterial: "Archival threads", threadThickness: "0.6mm", threadSize: "No. 3", threadColor: "Ebony White", nails: 2800, hours: "16 Hours", difficulty: "Intermediate (3/5)", dateAdded: "2026-07-11", availability: "In Stock"
+            }
+        ];
+
+        let products = JSON.parse(localStorage.getItem('sc03_products'));
+        if (!products || products.length === 0) {
+            products = DEFAULT_CATALOG;
+            localStorage.setItem('sc03_products', JSON.stringify(products));
+        }
+
+        // --- 2. GLOBAL ACTIONS & NAVIGATION ---
+        function showSection(sectionId) {
+            document.querySelectorAll('.app-route-view').forEach(view => view.classList.add('hidden'));
+            const target = document.getElementById(sectionId);
+            if (target) target.classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleMobileMenu() {
+            const drawer = document.getElementById('mobile-menu-drawer');
+            const backdrop = document.getElementById('mobile-menu-backdrop');
+            drawer.classList.toggle('translate-x-full');
+            backdrop.classList.toggle('hidden');
+        }
+
+        function toggleSearch() {
+            document.getElementById('search-overlay').classList.toggle('hidden');
+        }
+
+        function toggleReviewModal() {
+            document.getElementById('review-modal').classList.toggle('hidden');
+        }
+
+        function toggleTrackModal() {
+            document.getElementById('track-modal').classList.toggle('hidden');
+            document.getElementById('track-result').classList.add('hidden');
+        }
+
+        function saveToStorage() {
+            localStorage.setItem('sc03_products', JSON.stringify(products));
+            localStorage.setItem('sc03_reviews', JSON.stringify(reviews));
+            localStorage.setItem('sc03_cart', JSON.stringify(cart));
+        }
+
+        // --- 3. DYNAMIC RENDERING & MARQUEE LOOPS ---
+        function renderGallery(filter = 'all') {
+            const grid = document.getElementById('gallery-grid');
+            if(!grid) return;
+            grid.innerHTML = '';
+            
+            const filtered = filter === 'all' ? products : products.filter(p => p.category === filter);
+            
+            filtered.forEach(p => {
+                const card = document.createElement('div');
+                card.className = "glass-card p-4 rounded-xl border border-luxuryGold/10 space-y-4 animate-fadeIn flex flex-col justify-between";
+                card.innerHTML = `
+                    <div class="relative aspect-square overflow-hidden rounded-lg cursor-zoom-in" onclick="openProductModal('${p.id}')">
+                        <img src="${p.img}" alt="${p.name}" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105">
+                        <div class="absolute top-2 right-2 bg-luxuryBlack/80 px-2 py-1 rounded text-[10px] text-luxuryGold border border-luxuryGold/20">₹${p.price}</div>
+                    </div>
+                    <div class="space-y-1 grow flex flex-col justify-between">
+                        <h4 class="font-serif text-lg font-bold text-luxuryCream leading-tight mt-2">${p.name}</h4>
+                        <div class="flex justify-between items-center pt-2">
+                            <span class="text-[10px] uppercase text-gray-500">${p.category}</span>
+                            <button onclick="openProductModal('${p.id}')" class="text-xs font-bold text-luxuryGold hover:text-luxuryCream transition">Details →</button>
+                        </div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function handleDropdownFilter(val) {
+            renderGallery(val);
+        }
+
+        function filterGallery(cat) {
+            renderGallery(cat);
+        }
+
+        // --- 4. ACCORDION DIRECTORY RENDERING ---
+        function renderAccordion() {
+            const container = document.getElementById('string-art-index-accordion');
+            if(!container) return;
+            container.innerHTML = '';
+            stringArtTypes.forEach((t, i) => {
+                const card = document.createElement('div');
+                card.className = "border border-luxuryGold/15 rounded-lg overflow-hidden";
+                card.innerHTML = `
+                    <button onclick="toggleAccordion(${i})" class="w-full bg-luxuryCharcoal px-4 py-3 flex justify-between items-center text-xs uppercase tracking-widest font-bold text-luxuryGold focus:outline-none">
+                        <span>⚜ ${t.title}</span>
+                        <i id="acc-icon-${i}" class="fa-solid fa-chevron-down"></i>
+                    </button>
+                    <div id="acc-body-${i}" class="hidden p-4 bg-luxuryBlack/80 text-xs text-gray-300 leading-relaxed border-t border-luxuryGold/10">
+                        <p>${t.content}</p>
+                        <button onclick="window.open('https://wa.me/919079231779?text=Hi, I am interested in ordering: ${encodeURIComponent(t.title)}')" class="mt-3 bg-luxuryGold hover:bg-luxuryGoldHover text-luxuryBlack px-4 py-2 font-bold uppercase tracking-wider rounded text-[10px] transition">Inquire This Style</button>
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function toggleAccordion(idx) {
+            const body = document.getElementById(`acc-body-${idx}`);
+            const icon = document.getElementById(`acc-icon-${idx}`);
+            body.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // --- 5. SOCIAL HUB POP-UP ---
+        function toggleSocialHub() {
+            const menu = document.getElementById('social-hub-menu');
+            const icon = document.getElementById('hub-trigger-icon');
+            
+            if (menu.classList.contains('scale-y-0')) {
+                menu.classList.remove('scale-y-0', 'opacity-0', 'translate-y-10', 'pointer-events-none');
+                menu.classList.add('scale-y-100', 'opacity-100', 'translate-y-0');
+                icon.classList.replace('fa-chevron-up', 'fa-chevron-down');
+            } else {
+                menu.classList.add('scale-y-0', 'opacity-0', 'translate-y-10', 'pointer-events-none');
+                menu.classList.remove('scale-y-100', 'opacity-100', 'translate-y-0');
+                icon.classList.replace('fa-chevron-down', 'fa-chevron-up');
+            }
+        }
+
+        // --- 6. ARTWORK LIGHTBOX SYSTEM ---
+        function openLightbox(src) {
+            const modal = document.getElementById('lightbox-modal');
+            const img = document.getElementById('lightbox-img');
+            img.src = src;
+            modal.classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // --- 7. PRODUCT DETAILS MODAL ---
+        function openProductModal(id) {
+            const p = products.find(x => x.id === id);
+            if (!p) return;
+            activeProductForCertificate = p;
+
+            document.getElementById('modal-img').src = p.img;
+            document.getElementById('modal-title').textContent = p.name;
+            document.getElementById('modal-price').textContent = formatVal(p.price);
+            document.getElementById('modal-desc').textContent = p.desc || "";
+
+            // Specs Table builder
+            const specsTable = document.getElementById('specs-table-body');
+            const specsData = [
+                { k: "Product Name", v: p.name },
+                { k: "Price Structure", v: formatVal(p.price) },
+                { k: "Art Typology", v: p.artType || "Monochromatic Shading Thread Art" },
+                { k: "Board size", v: p.boardSize || '36" x 36" (3ft x 3ft)' },
+                { k: "Board coating color", v: p.boardColor || "Matte Velvet Black" },
+                { k: "Outer framing type", v: p.frameType || "Custom Stained Hardwood Profile" },
+                { k: "Framing coloration", v: p.frameColor || "Aesthetic Gold Trim" },
+                { k: "Thread core material", v: p.threadMaterial || "Nylon Silk Filaments" },
+                { k: "Thread micro thickness", v: p.threadThickness || "0.6mm Micro-tension" },
+                { k: "Thread size gauge", v: p.threadSize || "No. 3 Archival Weft" },
+                { k: "Thread selection hue", v: p.threadColor || "Ebony White" },
+                { k: "Precision nail counts", v: `${p.nails || '3200'} Nails` },
+                { k: "Creation crafted hours", v: p.hours || "18 Hours" },
+                { k: "Art difficulty level", v: p.difficulty || "Expert (4/5)" },
+                { k: "Category sector", v: p.category.toUpperCase() },
+                { k: "Availability state", v: p.availability || "In Stock" },
+                { k: "Registry added date", v: p.dateAdded || "2026-07-09" }
+            ];
+
+            specsTable.innerHTML = specsData.map(spec => `
+                <tr class="hover:bg-luxuryGold/5 transition">
+                    <td class="px-4 py-2 text-gray-500 font-semibold w-1/2">${spec.k}</td>
+                    <td class="px-4 py-2 text-luxuryCream font-bold">${spec.v}</td>
+                </tr>
+            `).join('');
+
+            document.getElementById('modal-whatsapp-btn').onclick = () => {
+                window.open(`https://wa.me/919079231779?text=Hi, I am interested in inquiring about: ${encodeURIComponent(p.name)}`);
+            };
+
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-modal').classList.add('hidden');
+        }
+
+        function copyShareLink() {
+            if(!activeProductForCertificate) return;
+            navigator.clipboard.writeText(window.location.href);
+            showToast("Copied to clipboard!");
+        }
+
+        function generateDigitalCertificate() {
+            if(!activeProductForCertificate) return;
+            document.getElementById('cert-title').textContent = activeProductForCertificate.name;
+            document.getElementById('cert-registry-id').textContent = `ID: SC03-${activeProductForCertificate.id}-${Math.floor(Math.random()*90000 + 10000)}`;
+            document.getElementById('certificate-modal').classList.remove('hidden');
+        }
+
+        function closeCertificate() {
+            document.getElementById('certificate-modal').classList.add('hidden');
+        }
+
+        // --- 8. SHOPPING CART SYSTEM ---
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.toggle('translate-x-full');
+        }
+
+        function updateCartCount() {
+            const el = document.getElementById('cart-count');
+            if (el) el.innerText = cart.length;
+        }
+
+        // --- 9. ADMINISTRATIVE CONTROL CENTRE ---
+        let adminAuth = false;
+        function requestAdminAccess() {
+            showSection('admin-view');
+            if(adminAuth) {
+                document.getElementById('admin-login-shield').classList.add('hidden');
+                document.getElementById('admin-dashboard-panel').classList.remove('hidden');
+            } else {
+                document.getElementById('admin-login-shield').classList.remove('hidden');
+                document.getElementById('admin-dashboard-panel').classList.add('hidden');
+            }
+        }
+
+        function handleAdminAuth() {
+            const pass = document.getElementById('admin-pass').value;
+            if(pass === 'Admin123') { // class="notranslate" protects this [3]
+                adminAuth = true;
+                document.getElementById('admin-login-shield').classList.add('hidden');
+                document.getElementById('admin-dashboard-panel').classList.remove('hidden');
+                renderAdminCatalog();
+                document.getElementById('admin-err').classList.add('hidden');
+            } else {
+                document.getElementById('admin-err').classList.remove('hidden');
+            }
+        }
+
+        function handleAdminLogOut() {
+            adminAuth = false;
+            document.getElementById('admin-pass').value = '';
+            document.getElementById('admin-login-shield').classList.remove('hidden');
+            document.getElementById('admin-dashboard-panel').classList.add('hidden');
+        }
+
+        function switchAdminTab(tabName) {
+            const tabPort = document.getElementById('admin-portfolio-section');
+            const tabHero = document.getElementById('admin-hero-banner-section');
+            const tabBackup = document.getElementById('admin-data-backup-section');
+            const btnPort = document.getElementById('admin-tab-portfolio');
+            const btnHero = document.getElementById('admin-tab-hero');
+            const btnBackup = document.getElementById('admin-tab-backup');
+
+            tabPort.classList.add('hidden');
+            tabHero.classList.add('hidden');
+            tabBackup.classList.add('hidden');
+            
+            btnPort.className = "px-4 py-2 border-b-2 border-transparent text-gray-400 hover:text-luxuryCream text-xs uppercase tracking-widest font-bold transition";
+            btnHero.className = "px-4 py-2 border-b-2 border-transparent text-gray-400 hover:text-luxuryCream text-xs uppercase tracking-widest font-bold transition";
+            btnBackup.className = "px-4 py-2 border-b-2 border-transparent text-gray-400 hover:text-luxuryCream text-xs uppercase tracking-widest font-bold transition";
+
+            if(tabName === 'portfolio') {
+                tabPort.classList.remove('hidden');
+                btnPort.className = "px-4 py-2 border-b-2 border-luxuryGold text-luxuryGold text-xs uppercase tracking-widest font-bold transition";
+            } else if (tabName === 'hero-banner') {
+                tabHero.classList.remove('hidden');
+                btnHero.className = "px-4 py-2 border-b-2 border-luxuryGold text-luxuryGold text-xs uppercase tracking-widest font-bold transition";
+            } else {
+                tabBackup.classList.remove('hidden');
+                btnBackup.className = "px-4 py-2 border-b-2 border-luxuryGold text-luxuryGold text-xs uppercase tracking-widest font-bold transition";
+            }
+        }
+
+        // Multi Image Slider and upload handlers
+        async function handleAdminAddProduct(event) {
+            event.preventDefault();
+            const name = document.getElementById('admin-p-name').value;
+            const category = document.getElementById('admin-p-cat').value;
+            const price = parseFloat(document.getElementById('admin-p-price').value);
+            const comparePrice = parseFloat(document.getElementById('admin-p-compare-price').value) || 0;
+            const desc = document.getElementById('admin-p-desc').value;
+            const file = document.getElementById('admin-p-img-file').files[0];
+
+            if(!file) {
+                showToast("Please upload an image file");
+                return;
+            }
+
+            try {
+                // Compression execution [3]
+                const base64Img = await compressAndConvertImage(file);
+                const newProduct = {
+                    id: 'p-' + Date.now(),
+                    name,
+                    category,
+                    price,
+                    comparePrice,
+                    img: base64Img,
+                    desc
+                };
+
+                products.push(newProduct);
+                localStorage.setItem('sc03_products', JSON.stringify(products));
+                showToast("Artwork published successfully!");
+                
+                event.target.reset();
+                renderGallery();
+                renderAdminCatalog();
+            } catch (err) {
+                showToast("Error processing image file");
+                console.error(err);
+            }
+        }
+
+        function deleteAdminProduct(id) {
+            products = products.filter(p => p.id !== id);
+            localStorage.setItem('sc03_products', JSON.stringify(products));
+            showToast("Artwork removed");
+            renderGallery();
+            renderAdminCatalog();
+        }
+
+        function renderAdminCatalog() {
+            const container = document.getElementById('admin-products-list');
+            if(!container) return;
+            container.innerHTML = '';
+            products.forEach(p => {
+                const item = document.createElement('div');
+                item.className = "flex justify-between items-center bg-luxuryBlack/40 p-3 rounded border border-luxuryGold/10 text-xs";
+                item.innerHTML = `
+                    <div class="flex items-center space-x-3">
+                        <img src="${p.img}" class="h-10 w-10 object-cover rounded">
+                        <div>
+                            <p class="font-bold text-luxuryCream">${p.name}</p>
+                            <p class="text-[10px] text-luxuryGold">₹${p.price} | ${p.category}</p>
+                        </div>
+                    </div>
+                    <button onclick="deleteAdminProduct('${p.id}')" class="text-red-500 hover:text-red-700 text-base"><i class="fa-solid fa-trash-can"></i></button>
+                `;
+                container.appendChild(item);
+            });
+        }
+
+        // Hero Background Customizer with Auto-Compression [3]
+        async function uploadHeroBackground(event) {
+            const file = event.target.files[0];
+            if(!file) return;
+            try {
+                const base64Img = await compressAndConvertImage(file, 1600, 1000, 0.7);
+                localStorage.setItem('sc03_hero_bg', base64Img);
+                applyHeroBackground();
+                showToast("Hero Background updated!");
+            } catch (err) {
+                showToast("Error reading file");
+            }
+        }
+
+        function resetHeroBackground() {
+            localStorage.removeItem('sc03_hero_bg');
+            applyHeroBackground();
+            showToast("Background reset to default");
+        }
+
+        function applyHeroBackground() {
+            const savedBg = localStorage.getItem('sc03_hero_bg');
+            const imgEl = document.getElementById('hero-bg-img');
+            if(savedBg) {
+                imgEl.src = savedBg;
+            } else {
+                imgEl.src = "https://stringartportrait.in/cdn/shop/files/ChatGPT_Image_Apr_13_2026_02_24_46_PM.png?v=1776070518&width=1536";
+            }
+        }
+
+        // --- JSON BACKUP SYSTEM (Data Portability Feature) ---
+        function exportJSONBackup() {
+            const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify({
+                products: products,
+                reviews: reviews,
+                heroBg: localStorage.getItem('sc03_hero_bg')
+            }));
+            const downloadAnchor = document.createElement('a');
+            downloadAnchor.setAttribute("href", dataStr);
+            downloadAnchor.setAttribute("download", "SC03_System_Backup.json");
+            document.body.appendChild(downloadAnchor);
+            downloadAnchor.click();
+            downloadAnchor.remove();
+            showToast("JSON Backup downloaded successfully!");
+        }
+
+        function triggerJSONImport() {
+            document.getElementById('json-import-file').click();
+        }
+
+        function importJSONBackup(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                try {
+                    const data = JSON.parse(e.target.result);
+                    if (data.products) {
+                        products = data.products;
+                        localStorage.setItem('sc03_products', JSON.stringify(products));
+                    }
+                    if (data.reviews) {
+                        reviews = data.reviews;
+                        localStorage.setItem('sc03_reviews', JSON.stringify(reviews));
+                    }
+                    if (data.heroBg) {
+                        localStorage.setItem('sc03_hero_bg', data.heroBg);
+                    }
+                    applyHeroBackground();
+                    renderGallery();
+                    renderReviews();
+                    renderAdminCatalog();
+                    showToast("Database restored successfully!", "success");
+                } catch (err) {
+                    alert("Invalid JSON schema file. Restore failed.");
+                }
+            };
+            reader.readAsText(file);
+        }
+
+        // --- 10. SYSTEM UTILITIES ---
+        function showToast(message, type = "success") {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = `glass-card p-4 border rounded-lg shadow-xl text-xs font-bold transition-all duration-300 pointer-events-auto flex items-center space-x-2 ${
+                type === "success" ? "border-emerald-500 text-emerald-400" :
+                type === "info" ? "border-luxuryGold text-luxuryGold" : "border-red-500 text-red-400"
+            }`;
+            toast.innerHTML = `<i class="fa-solid ${type === "success" ? "fa-circle-check" : "fa-circle-info"}"></i> <span>${message}</span>`;
+            container.appendChild(toast);
+            setTimeout(() => {
+                toast.classList.add('opacity-0');
+                setTimeout(() => toast.remove(), 300);
+            }, 3000);
+        }
+
+        function changeLanguage(val) {
+            const combo = document.querySelector('.goog-te-combo');
+            if(combo) {
+                combo.value = val;
+                combo.dispatchEvent(new Event('change'));
+                localStorage.setItem('sc03_lang', val);
+                showToast(`Language switched to: ${val.toUpperCase()}`, "info");
+            } else {
+                showToast("Translation Engine loading...", "error");
+            }
+        }
+
+        function switchCurrency() {
+            activeCurrency = document.getElementById('currency-switcher').value;
+            renderGallery();
+            showToast(`Currency converted to: ${activeCurrency}`);
+        }
+
+        function trackArtwork() {
+            const trackId = document.getElementById('order-track-id').value.trim();
+            if(!trackId) return;
+
+            document.getElementById('track-display-id').textContent = trackId;
+            document.getElementById('track-result').classList.remove('hidden');
+            
+            const phases = ["Mapping Coordinates", "artisan String-weaving session", "Dispatched with Carrier"];
+            const phase = phases[Math.floor(Math.random() * phases.length)];
+            document.getElementById('track-display-phase').textContent = phase;
+
+            document.getElementById('track-step-1').className = "p-2 bg-luxuryGold/10 border border-luxuryGold/30 text-luxuryGold rounded";
+            document.getElementById('track-step-2').className = "p-2 bg-neutral-900 text-gray-600 rounded";
+            document.getElementById('track-step-3').className = "p-2 bg-neutral-900 text-gray-600 rounded";
+
+            if (phase.includes("weaving") || phase.includes("Dispatched")) {
+                document.getElementById('track-step-2').className = "p-2 bg-luxuryGold/10 border border-luxuryGold/30 text-luxuryGold rounded";
+            }
+            if (phase.includes("Dispatched")) {
+                document.getElementById('track-step-3').className = "p-2 bg-luxuryGold/10 border border-luxuryGold/30 text-luxuryGold rounded";
+            }
+        }
+
+        function dispatchCustomOrder() {
+            const size = document.getElementById('custom-size').value;
+            const frame = document.getElementById('custom-frame').value;
+            const details = document.getElementById('custom-details-msg').value;
+
+            const message = `Hi, I am interested in placing a Custom String Art Portrait order:\n- Canvas Size: ${size}\n- Frame Type: ${frame}\n- Details: ${details}`;
+            window.open(`https://wa.me/919079231779?text=${encodeURIComponent(message)}`);
+        }
+
+        // --- 11. INITIALIZATION ---
+        window.addEventListener('DOMContentLoaded', () => {
+            renderGallery();
+            renderAccordion();
+            applyHeroBackground();
+            
+            // Auto Language restore fallback
+            const savedLang = localStorage.getItem('sc03_lang');
+            if (savedLang) {
+                setTimeout(() => { changeLanguage(savedLang); }, 2000);
+            }
+
+            const marquee = document.getElementById('reviews-container');
+            reviews.forEach(r => {
+                const card = document.createElement('div');
+                card.className = "glass-card p-6 rounded-lg border border-luxuryGold/10 max-w-xs shrink-0 flex flex-col justify-between";
+                card.innerHTML = `
+                    <p class="text-xs text-gray-300 italic">"${r.text}"</p>
+                    <div class="flex justify-between items-center mt-4">
+                        <span class="text-[10px] font-bold text-luxuryGold uppercase">${r.name}</span>
+                        <span class="text-xs text-amber-500">⭐⭐⭐⭐⭐</span>
+                    </div>
+                `;
+                marquee.appendChild(card);
+            });
+        });
+    </script>
+</body>
+</html>
