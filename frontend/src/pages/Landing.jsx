@@ -1,3 +1,4 @@
+import StringArtStudio from "@/components/StringArtStudio";
 import React, { useState, useEffect, useMemo } from "react";
 import {
   Instagram, MessageCircle, ArrowUpRight, ArrowRight, MapPin, Menu, X, Quote,
@@ -715,6 +716,7 @@ export default function Landing() {
       <Footer settings={settings} />
       <FloatingWA settings={settings} />
       <ProductDialog product={openProduct} onClose={() => setOpenProduct(null)} whatsapp={settings.whatsapp} />
-    </main>
+      <StringArtStudio />
+</main>
   );
 }
