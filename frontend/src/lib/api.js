@@ -10,13 +10,15 @@ export const clearAdminToken = () => localStorage.removeItem(ADMIN_TOKEN_KEY);
 
 const authHeaders = () => ({ headers: { "X-Admin-Token": getAdminToken() } });
 
+const normalizeProducts = (d) => Array.isArray(d) ? d : (d && (d.products || d.items)) || [];
+const fetchFallbackProducts = () => fetch("/data/sample-art.json").then((r) => (r.ok ? r.json() : [])).then(normalizeProducts).catch(() => []);
+
 export const api = {
   // public
   getSettings: () => axios.get(`${API}/settings`).then((r) => r.data),
-  getProducts: () => axios.get(`${API}/products`).then((r) => r.data),
+    getProducts: () => axios.get(API + "/products").then((r) => normalizeProducts(r.data)).catch(fetchFallbackProducts),
  // Reviews (Public)
-  getReviews: () =>
-    axios.get(`${API}/reviews`).then((r) => r.data),
+    getReviews: (productId) => axios.get(API + "/reviews", { params: productId ? { productId } : {} }).then((r) => r.data).catch(() => []),
 
   createReview: (body) =>
     axios.post(`${API}/reviews`, body).then((r) => r.data),
