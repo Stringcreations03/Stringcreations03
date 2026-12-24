@@ -673,7 +673,7 @@ const DEFAULT_SETTINGS = {
   about_short: "Bespoke string art — hand-nailed onto solid wood, threaded across thousands of tiny anchors. No prints. No reproductions. Only originals.",
   about_long: "String art is the ancient craft of drawing with thread.",
   whatsapp: "919999999999",
-  email: "hello@stringcreations03.com",
+  email: "hello@String Creations 03.com",
   instagram: "https://instagram.com",
   facebook: "",
   youtube: "",
