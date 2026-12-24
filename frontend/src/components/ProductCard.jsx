@@ -1,3 +1,4 @@
+import { api } from "@/lib/api";
 import React, { useState } from "react";
 import { X, ArrowLeft, ArrowRight, MessageCircle, ShieldCheck } from "lucide-react";
 
@@ -53,6 +54,14 @@ const embedUrl = (url) => {
 
 export const ProductDialog = ({ product, onClose, whatsapp }) => {
   const [idx, setIdx] = useState(0);
+  const [reviews, setReviews] = useState([]);
+  const [revName, setRevName] = useState("");
+  const [revRating, setRevRating] = useState(5);
+  const [revComment, setRevComment] = useState("");
+  const [revMsg, setRevMsg] = useState("");
+  const productId = product ? product.id : null;
+  useEffect(() => { setIdx(0); setRevMsg(""); if (!productId) return; api.getReviews(productId).then((d) => setReviews(Array.isArray(d) ? d : (d && d.reviews) || [])).catch(() => setReviews([])); }, [productId]);
+  const handleReviewSubmit = async (e) => { e.preventDefault(); if (!product || !product.id || !revComment.trim()) return; try { await api.createReview({ productId: product.id, name: revName.trim() || "Collector", rating: Number(revRating) || 5, comment: revComment.trim() }); setRevName(""); setRevComment(""); setRevMsg("Submitted for moderation."); const d = await api.getReviews(product.id); setReviews(Array.isArray(d) ? d : (d && d.reviews) || []); } catch (_) { setRevMsg("Could not submit review."); } };
   if (!product) return null;
   const images = product.images || [];
   const cur = images[idx];
@@ -171,6 +180,23 @@ export const ProductDialog = ({ product, onClose, whatsapp }) => {
               </div>
             )}
 
+            <div className="mt-8 pt-6 border-t border-ink/15" data-testid="product-reviews">
+              <div className="text-[11px] uppercase tracking-widest-2 text-teal mb-3">Reviews ({reviews.length})</div>
+              <div className="space-y-2.5 mb-4 max-h-40 overflow-y-auto">
+                {reviews.length === 0 ? (<div className="text-xs text-ink-soft/70">No reviews yet.</div>) : reviews.map((r, i) => (<div key={r.id || i} className="text-xs border border-ink/10 p-2.5 rounded-sm"><div className="flex justify-between text-ink"><span>{r.name || "Collector"}</span><span>{r.rating || 5}/5</span></div><p className="text-ink-soft mt-1">{r.comment}</p></div>))}
+              </div>
+              <form onSubmit={handleReviewSubmit} className="space-y-2">
+                <div className="grid grid-cols-3 gap-2">
+                  <input value={revName} onChange={(e) => setRevName(e.target.value)} placeholder="Your name" className="col-span-2 bg-canvas-deep border border-ink/15 px-3 py-2 text-xs text-ink rounded-sm" />
+                  <select value={revRating} onChange={(e) => setRevRating(e.target.value)} className="bg-canvas-deep border border-ink/15 px-2 py-2 text-xs text-ink rounded-sm"><option value="5">5 ★</option><option value="4">4 ★</option><option value="3">3 ★</option><option value="2">2 ★</option><option value="1">1 ★</option></select>
+                </div>
+                <textarea value={revComment} onChange={(e) => setRevComment(e.target.value)} placeholder="Share your thoughts..." rows={2} className="w-full bg-canvas-deep border border-ink/15 px-3 py-2 text-xs text-ink rounded-sm" />
+                <div className="flex items-center justify-between gap-2">
+                  <button type="submit" className="bg-canvas-deep border border-ink/25 text-ink hover:text-teal px-4 py-2 text-[11px] uppercase tracking-widest-2 rounded-sm">Post Review</button>
+                  {revMsg && <span className="text-xs text-ink-soft">{revMsg}</span>}
+                </div>
+              </form>
+            </div>
             <a
               href={wa(whatsapp || "919999999999", `Hi! I'd like to order the "${product.title}"${product.price ? " (" + product.price + ")" : ""}. Please share the next steps.`)}
               target="_blank"
