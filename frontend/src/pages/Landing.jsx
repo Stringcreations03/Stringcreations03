@@ -235,7 +235,7 @@ const Marquee = () => (
 );
 
 const Works = ({ products, onOpenProduct, settings }) => {
-  const safeProducts = Array.isArray(products) ? products : [];
+  const safeProducts = useMemo(() => (Array.isArray(products) ? products : []), [products]);
   const [filter, setFilter] = useState("All");
   const categories = useMemo(
     () => ["All", ...Array.from(new Set(safeProducts.map((p) => p.category).filter(Boolean)))],
