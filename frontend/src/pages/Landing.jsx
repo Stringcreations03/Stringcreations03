@@ -239,7 +239,7 @@ const Works = ({ products, onOpenProduct, settings }) => {
   const [filter, setFilter] = useState("All");
   const categories = useMemo(
     () => ["All", ...Array.from(new Set(safeProducts.map((p) => p.category).filter(Boolean)))],
-    [products]
+    [safeProducts]
   );
   const shown = filter === "All" ? safeProducts : safeProducts.filter((p) => p && p.category === filter);
 
