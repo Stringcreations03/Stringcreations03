@@ -1,1 +1,0 @@
-  'const fetchFallbackProducts = () = ? r.json() : [])).then(normalizeProducts).catch(() =;',
