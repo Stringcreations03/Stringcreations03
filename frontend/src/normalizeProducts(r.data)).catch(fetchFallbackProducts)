@@ -1,0 +1,1 @@
+s = s.replace(/getProducts:[\r\n]*\r?\n/, '  getProducts: () = + "/products").then((r) =,' + eol);

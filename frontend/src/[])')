@@ -1,0 +1,1 @@
+s = s.replace(/getReviews:\s*\(\)\s*=, 'getReviews: (productId) = + "/reviews", { params: productId ? { productId } : {} }).then((r) =;
